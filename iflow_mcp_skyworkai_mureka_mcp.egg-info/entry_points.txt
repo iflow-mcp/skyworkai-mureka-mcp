@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_skyworkai-mureka-mcp = mureka_mcp.api:main

@@ -1,5 +1,5 @@
 [project]
-name = "mureka-mcp"
+name = "iflow-mcp_skyworkai-mureka-mcp"
 version = "0.0.13"
 description = "The mcp server of Mureka.ai"
 authors = [
@@ -26,7 +26,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mureka-mcp = "mureka_mcp.api:main"
+iflow-mcp_skyworkai-mureka-mcp = "mureka_mcp.api:main"
 
 [build-system]
 requires = ["setuptools>=45", "wheel"]
